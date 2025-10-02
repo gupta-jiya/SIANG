@@ -1,0 +1,201 @@
+MDoNER DPR REVIEW SYSTEM - FILE STRUCTURE
+═══════════════════════════════════════════════════════════════
+
+📁 Front/
+│
+├── 📄 Configuration Files
+│   ├── package.json                 # Dependencies and scripts
+│   ├── tsconfig.json                # TypeScript configuration
+│   ├── vite.config.ts               # Vite build configuration
+│   ├── tailwind.config.js           # Tailwind CSS settings
+│   ├── postcss.config.js            # PostCSS configuration
+│   ├── .env                         # Environment variables
+│   └── .gitignore                   # Git ignore rules
+│
+├── 📚 Documentation
+│   ├── README.md                    # Main project documentation
+│   ├── SETUP_GUIDE.md              # Detailed setup instructions
+│   ├── LOGO_SETUP.md               # Logo integration guide
+│   ├── LOGO_INTEGRATION_SUMMARY.md # Logo quick reference
+│   ├── PROJECT_STATUS.md           # Current progress status
+│   └── PROJECT_STRUCTURE.txt       # This file
+│
+├── 📁 public/                       # Static assets
+│   ├── index.html                   # HTML template
+│   └── assets/
+│       └── images/
+│           ├── mdoner-logo.png      # ⚠️ ADD YOUR LOGO HERE!
+│           ├── README.md            # Logo asset guidelines
+│           └── PLACE_LOGO_HERE.txt  # Quick instructions
+│
+└── 📁 src/                          # Source code
+    │
+    ├── 📄 App.tsx                   # Main app component
+    ├── 📄 main.tsx                  # Application entry point
+    ├── 📄 router.tsx                # Route configuration
+    │
+    ├── 📁 styles/
+    │   └── globals.css              # Global CSS with Tailwind
+    │
+    ├── 📁 types/                    # TypeScript definitions
+    │   ├── user.types.ts            # User & role types
+    │   ├── dpr.types.ts             # DPR, feedback, appeal types
+    │   ├── notification.types.ts    # Notification types
+    │   └── auth.types.ts            # Auth context types
+    │
+    ├── 📁 utils/                    # Utility functions
+    │   ├── constants.ts             # App constants
+    │   ├── helpers.ts               # Helper functions
+    │   └── cn.ts                    # Tailwind class merger
+    │
+    ├── 📁 contexts/                 # React Context providers
+    │   ├── AuthContext.tsx          # ✅ Authentication state
+    │   └── NotificationContext.tsx  # ✅ Notification state
+    │
+    ├── 📁 hooks/                    # Custom React hooks
+    │   └── (To be created)
+    │
+    ├── 📁 services/                 # API services
+    │   └── (To be created)
+    │
+    ├── 📁 components/               # React components
+    │   │
+    │   ├── 📁 common/               # Common components ✅
+    │   │   ├── Header.tsx           # Navigation header with logo
+    │   │   ├── Footer.tsx           # Footer with contact info
+    │   │   ├── Sidebar.tsx          # Role-based sidebar menu
+    │   │   ├── Button.tsx           # Button with variants
+    │   │   ├── Card.tsx             # Card component
+    │   │   ├── StatusBadge.tsx      # Status display badge
+    │   │   ├── LoadingSpinner.tsx   # Loading indicator
+    │   │   └── ProtectedRoute.tsx   # Route protection
+    │   │
+    │   ├── 📁 auth/                 # Auth components
+    │   │   └── (To be created)
+    │   │
+    │   ├── 📁 stakeholder/          # Stakeholder components
+    │   │   └── (To be created)
+    │   │
+    │   ├── 📁 engineer/             # Engineer components
+    │   │   └── (To be created)
+    │   │
+    │   └── 📁 shared/               # Shared components
+    │       └── (To be created)
+    │
+    ├── 📁 layouts/                  # Layout components ✅
+    │   ├── PublicLayout.tsx         # Layout for public pages
+    │   ├── StakeholderLayout.tsx    # Layout for stakeholder
+    │   └── EngineerLayout.tsx       # Layout for engineer
+    │
+    └── 📁 pages/                    # Page components
+        │
+        ├── 📁 public/               # Public pages
+        │   ├── HomePage.tsx         # ✅ Landing page (COMPLETE)
+        │   ├── LoginPage.tsx        # ✅ Login form (COMPLETE)
+        │   ├── RegisterPage.tsx     # ⏳ Placeholder
+        │   ├── AboutPage.tsx        # ⏳ Placeholder
+        │   ├── HelpPage.tsx         # ⏳ Placeholder
+        │   ├── ContactPage.tsx      # ⏳ Placeholder
+        │   └── ForgotPasswordPage.tsx # ⏳ Placeholder
+        │
+        ├── 📁 stakeholder/          # Stakeholder pages
+        │   ├── StakeholderDashboard.tsx    # ⏳ Placeholder
+        │   ├── UploadDPRPage.tsx           # ⏳ Placeholder
+        │   ├── MySubmissionsPage.tsx       # ⏳ Placeholder
+        │   ├── DPRDetailsPage.tsx          # ⏳ Placeholder
+        │   ├── AIFeedbackReviewPage.tsx    # ⏳ Placeholder
+        │   ├── AppealSubmissionPage.tsx    # ⏳ Placeholder
+        │   ├── NotificationsCenterPage.tsx # ⏳ Placeholder
+        │   └── ProfilePage.tsx             # ⏳ Placeholder
+        │
+        ├── 📁 engineer/             # Engineer pages
+        │   ├── EngineerDashboard.tsx       # ⏳ Placeholder
+        │   ├── PendingReviewsPage.tsx      # ⏳ Placeholder
+        │   ├── DPRReviewPage.tsx           # ⏳ Placeholder
+        │   ├── ApprovedProjectsPage.tsx    # ⏳ Placeholder
+        │   ├── ProjectTrackingPage.tsx     # ⏳ Placeholder
+        │   ├── AppealsReviewPage.tsx       # ⏳ Placeholder
+        │   ├── MeetingSchedulerPage.tsx    # ⏳ Placeholder
+        │   └── ReportsAnalyticsPage.tsx    # ⏳ Placeholder
+        │
+        └── 📁 shared/               # Shared pages
+            └── NotFoundPage.tsx     # ⏳ Placeholder (404 page)
+
+
+═══════════════════════════════════════════════════════════════
+
+LEGEND:
+───────
+✅ Complete and functional
+⏳ Created but needs implementation
+⚠️ ACTION REQUIRED (add logo file)
+📁 Directory/Folder
+📄 File
+📚 Documentation
+
+═══════════════════════════════════════════════════════════════
+
+KEY FILES TO KNOW:
+──────────────────
+
+Entry Points:
+  • src/main.tsx          - Application starts here
+  • src/App.tsx           - Main app component with providers
+  • src/router.tsx        - All routes defined here
+  • public/index.html     - HTML template
+
+Configuration:
+  • package.json          - Dependencies list
+  • tsconfig.json         - TypeScript settings
+  • tailwind.config.js    - Custom theme colors
+  • .env                  - Environment variables
+
+Core Logic:
+  • src/contexts/         - Global state management
+  • src/types/            - TypeScript type definitions
+  • src/utils/            - Helper functions
+
+UI Components:
+  • src/components/common/    - Reusable UI elements
+  • src/layouts/              - Page layouts
+  • src/pages/                - All pages
+
+Styling:
+  • src/styles/globals.css    - Global styles + Tailwind
+  • tailwind.config.js        - Custom colors and theme
+
+Documentation:
+  • README.md                 - Start here!
+  • SETUP_GUIDE.md           - Detailed setup
+  • LOGO_SETUP.md            - Logo instructions
+  • PROJECT_STATUS.md        - Current status
+
+═══════════════════════════════════════════════════════════════
+
+FILE COUNTS:
+────────────
+✅ Complete:        ~40 files
+⏳ Placeholder:     ~20 files
+📚 Documentation:   7 files
+📦 Config files:    7 files
+
+Total:             ~74 files created
+
+═══════════════════════════════════════════════════════════════
+
+QUICK NAVIGATION:
+─────────────────
+
+Want to...                          Go to...
+─────────────────────────────────   ───────────────────────────
+Add logo                            public/assets/images/
+Change colors                       tailwind.config.js
+Modify header                       src/components/common/Header.tsx
+Add new page                        src/pages/[role]/
+Update routes                       src/router.tsx
+Add new type                        src/types/
+Create utility function             src/utils/helpers.ts
+Modify global styles                src/styles/globals.css
+Configure authentication            src/contexts/AuthContext.tsx
+
+═══════════════════════════════════════════════════════════════
